@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web-सेतु</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="company_logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <!--main div container-->
+    <div class="p-0 container-fluid">
+        <!--nav bar div -->
+        <nav class="navbar navbar-expand-lg navbar-light  sticky-top" style="background-color: #968383;">
+            <div class="container-fluid">
+                <!-- Brand -->
+                <a class="navbar-brand text-rgb(11 52 64)" href="#"
+                    style="font-family: Pacifico, cursive; font-weight:bold; font-size: 40px;">Web-</a>
+                <a class="navbar-brand text-rgb(11 52 64)" href="#"
+                    style="font-family: Tillana, system-ui; font-weight:bold; font-size: 40px;margin-left: -1%;">सेतु</a>
+
+                <!-- Toggler/collapsibe Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar links -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul id="nav-link" class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(5, 2, 50)" href="#"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#project"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#about_us"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;">About-us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="nav-item" class="nav-link text-rgb(11 52 64)" href="#contact"
+                                style="font-size: 20px; font-family: cursive; font-weight: bold;">Contact-us</a>
+                        </li>
+
+                        <!-- Dropdown -->
+                        <!-- Replace Bootstrap dropdown with custom  -->
+                        <ul class="navbar-nav">
+                            <!-- Dropdown Menu -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-rgb(11 52 64)" href="#" id="navbarDropdownMenuLink"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false"
+                                    style="font-size: 20px; font-family: cursive; font-weight: bold;">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                    <li><a class="dropdown-item" href="#">Education</a></li>
+                                    <li><a class="dropdown-item" href="#">E-commerce</a></li>
+                                    <li><a class="dropdown-item" href="#">Restaurant</a></li>
+                                    <li><a class="dropdown-item" href="#">Business</a></li>
+                                    <li><a class="dropdown-item" href="#">Personal</a></li>
+                                    <li><a class="dropdown-item" href="#">Hotel</a></li>
+                                    <li><a class="dropdown-item" href="#">Resorts</a></li>
+                                    <li><a class="dropdown-item" href="#">All type...</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </ul>
+
+                    <!-- Right side Sign-in/Sign-up -->
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-rgb(11 52 64)" href="sign_in.html"
+                                style="font-size: 20px; font-family: emoji; font-weight: bold;">Sign-in</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-rgb(11 52 64)" href="sign-up.html"
+                                style="font-size: 20px; font-family: emoji; font-weight: bold;">Sign-up</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+        <!--section-->
+        <section id="home">
+            <h1></h1>
+        </section>
+
+        <!--image box for image -->
+        <div class="image-box" style="position: relative; height: 100vh; ">
+            <img src="https://images.unsplash.com/photo-1433357094834-cdeebc8e9dce?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="company logo" class="img-fluid"
+                style="height: 100vh; width: 100vw; filter: blur(8px); object-fit: cover;">
+
+            <!-- Centered Welcome Text Div -->
+            <div class="welcome-text-div" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+               display: flex; flex-direction: column; align-items: center; text-align: center; width: 90%;">
+
+                <!-- Animated Welcome Text -->
+                <h1 class="welcome-text" style="font-family: Pacifico, cursive; font-size: 3rem; color: #fff;
+            text-shadow: 2px 2px 10px rgba(0,255,255,0.7); margin:0;
+            white-space: nowrap; overflow: hidden; border-right: 3px solid #fff;
+            animation: typing 3s steps(20) forwards, glow 1.5s ease-in-out infinite alternate;">
+                    Welcome to
+                </h1>
+
+                <!-- Animated Company Name -->
+                <h1 class="company-name" style="font-family: Tillana, system-ui; font-size: 3.5rem;
+            background: linear-gradient(90deg, #00ffc3, #c4fae1, #00d9ff, #319cff);
+            -webkit-background-clip: text; color: transparent; margin-top: 10px;
+            transform: translateX(-100%); animation: slideIn 2s forwards 3s;">
+                    Web-सेतु
+                </h1>
+
+                <!-- Original Text Div Below -->
+                <div class="text-div p-3 mb-3 rounded shadow-sm"
+                    style="width: 100%; margin-top: 30px; background: transparent; display: flex; flex-direction: column; align-items: center; text-align: center; color: white;">
+
+                    <!-- Web- सेतु ek line me -->
+                    <div style="display: flex; justify-content: center; align-items: center; gap: 8px;">
+                        <h2 class="text-dark fw-bold"
+                            style="font-family: Pacifico, cursive; margin: 0; text-shadow: 2px 2px 4px rgba(44, 230, 255, 0.5);">
+                            Web-
+                        </h2>
+                        <h2 class="text-dark fw-bold"
+                            style="font-family: Tillana, system-ui; font-size: 40px; margin: 0;text-shadow: 2px 2px 4px rgba(44, 230, 255, 0.5);">
+                            सेतु
+                        </h2>
+                    </div>
+
+                    <h2 class="text-dark fw-bold" style="font-family: Pac; margin-top: 10px;">
+                        Your Digital Bridge to the Internet
+                    </h2>
+
+                    <h2 class="text-dark fw-bold" style="font-family: Tillana, system-ui; margin-top: 5px;">
+                        We Build Websites That Connect You to the World
+                    </h2>
+
+                    <p class="text-secondary"
+                        style="font-family: cursive; font-size: 18px; max-width: 1130px; margin-top: 15px;">
+                        Web Setu ek digital solutions aur web development company hai jo businesses ko online platform
+                        par
+                        grow karne mein madad karti hai.
+                        Ye company website design, website development, e-commerce solutions, SEO optimization, aur
+                        digital
+                        marketing services provide karti hai.
+                        Web Setu ka mission hai ki har business ko modern aur user-friendly digital presence mile, jisse
+                        unka online visibility aur customer engagement badhe.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!--project main div-->
+        <div id="project" class="container my-5">
+            <div class="row g-5">
+
+                <!-- NewsSphere Project -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="project-box p-4 shadow-lg rounded-4 h-100" style="background:#fff;">
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <img src="image/long.png" class="img-fluid rounded-3" style="max-width: 280px;">
+                            <img src="image/short.png" class="img-fluid rounded-3" style="max-width: 180px;">
+                        </div>
+                        <div class="mt-4 text-center">
+                            <h2 class="fw-bold" style="font-family: Pacifico, cursive;">
+                                NewsSphere – A Modern News Website Project
+                            </h2>
+                            <p class="mt-3 text-muted" style="font-family: Pacifico, cursive;">
+                                The project demonstrates responsive design, dynamic content management,
+                                and user-friendly navigation for a seamless reading experience.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ElectroMart Project -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="project-box p-4 shadow-lg rounded-4 h-100" style="background:#fff;">
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <img src="image/elect-long.png" class="img-fluid rounded-3" style="max-width: 280px;">
+                            <img src="image/elect-short.png" class="img-fluid rounded-3" style="max-width: 180px;">
+                        </div>
+                        <div class="mt-4 text-center">
+                            <h2 class="fw-bold" style="font-family: Pacifico, cursive;">
+                                ElectroMart – Online Electronics Store Project
+                            </h2>
+                            <p class="mt-3 text-muted" style="font-family: Pacifico, cursive;">
+                                It features product listings, categories, and a user-friendly shopping interface,
+                                designed to showcase modern web design and functionality.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!--cloes-->
+
+        <!-- cards start -->
+        <section class="wrapper">
+            <!-- Outer div as container-fluid with black background -->
+            <div class="container card-container" style=" padding: 40px 20px; box-sizing: border-box;">
+
+                <div class="row">
+                    <!-- Card 1 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card text-dark card-has-bg click-col"
+                            style="background-image:url('https://source.unsplash.com/600x900/?tech,street');">
+                            <img class="card-img d-none" src="https://source.unsplash.com/600x900/?tech,street" alt="">
+                            <div class="card-img-overlay d-flex flex-column">
+                                <div class="card-body">
+                                    <small class="card-meta mb-2">Thought Leadership</small>
+                                    <h4 class="card-title mt-0" style="color: white; text-shadow: 1px 1px 3px black;">
+                                        “Web-सेतु transformed our local outreach. We saw a 40% increase in engagement
+                                        within weeks!”</h4>
+                                    <small style="color: #ccc;"><i class="far fa-clock"></i> October 15, 2020</small>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="media">
+                                        <img class="mr-3 rounded-circle"
+                                            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop&q=60"
+                                            alt="" style="max-width:50px">
+                                        <div class="media-body">
+                                            <h6 class="my-0 text-white d-block">Ritika Sharma</h6>
+                                            <small style="color: #ccc;">NGO Coordinator</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card text-dark card-has-bg click-col"
+                            style="background-image:url('https://source.unsplash.com/600x900/?tree,nature');">
+                            <img class="card-img d-none" src="https://source.unsplash.com/600x900/?tree,nature" alt="">
+                            <div class="card-img-overlay d-flex flex-column">
+                                <div class="card-body">
+                                    <small class="card-meta mb-2">Thought Leadership</small>
+                                    <h4 class="card-title mt-0" style="color: white; text-shadow: 1px 1px 3px black;">
+                                        “Web-सेतु didn’t just build us a website—they built us a digital identity. The
+                                        design is sleek, the user experience is seamless, and our customers love it.”
+                                    </h4>
+                                    <small style="color: #ccc;"><i class="far fa-clock"></i> June 1, 2024</small>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="media">
+                                        <img class="mr-3 rounded-circle"
+                                            src="https://plus.unsplash.com/premium_photo-1722682239201-21c8173e776b?w=600&auto=format&fit=crop&q=60"
+                                            alt="" style="max-width:50px">
+                                        <div class="media-body">
+                                            <h6 class="my-0 text-white d-block">Amit Verma</h6>
+                                            <small style="color: #ccc;">Small Business Owner</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card text-dark card-has-bg click-col"
+                            style="background-image:url('https://source.unsplash.com/600x900/?computer,design');">
+                            <img class="card-img d-none" src="https://source.unsplash.com/600x900/?computer,design"
+                                alt="">
+                            <div class="card-img-overlay d-flex flex-column">
+                                <div class="card-body">
+                                    <small class="card-meta mb-2">Satisfied</small>
+                                    <h4 class="card-title mt-0" style="color: white; text-shadow: 1px 1px 3px black;">
+                                        “The interface is intuitive and the support team is phenomenal. Highly
+                                        recommended!”</h4>
+                                    <small style="color: #ccc;"><i class="far fa-clock"></i> October 15, 2023</small>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="media">
+                                        <img class="mr-3 rounded-circle"
+                                            src="https://assets.codepen.io/460692/internal/avatars/users/default.png?format=auto&version=1688931977&width=80&height=80"
+                                            alt="" style="max-width:50px">
+                                        <div class="media-body">
+                                            <h6 class="my-0 text-white d-block">Oz Coruhlu</h6>
+                                            <small style="color: #ccc;">Director of UI/UX</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> <!-- row end -->
+                <!-- Remove the container if you want to extend the Footer to full width. -->
+
+                <!-- End of .container -->
+
+            </div> <!-- container-fluid card-container end -->
+        </section>
+
+        <!--about us page witjh section-->
+
+        <div id="about_us" class="container my-5">
+            <div class="row align-items-center g-5">
+
+                <!-- Left Side Image -->
+                <div class="col-lg-5 col-md-12 text-center">
+                    <img src="image/company logo 2.JPG" alt="About Us" class="img-fluid rounded-4 shadow-lg">
+                </div>
+
+                <!-- Right Side Content -->
+                <div class="col-lg-7 col-md-12">
+                    <h2 class="fw-bold mb-3" style="font-family: cursive;">
+                        About Us
+                    </h2>
+                    <p class="text-muted mb-4" style="font-size: 1.1rem; line-height: 1.8; font-family: cursive;">
+                        Welcome to <strong>YourCompany</strong>! We are a passionate team of designers, developers,
+                        and innovators dedicated to delivering high-quality digital solutions...
+                    </p>
+
+                    <h4 class="fw-semibold mb-3">Our Mission</h4>
+                    <ul class="text-muted">
+                        <li>Delivering innovative and reliable digital solutions.</li>
+                        <li>Building long-term relationships with our clients.</li>
+                        <li>Empowering businesses with modern technology.</li>
+                    </ul>
+
+                    <h4 class="fw-semibold mb-3 mt-4">Our Vision</h4>
+                    <p class="text-muted">
+                        To become a globally recognized company in providing digital transformation services.
+                    </p>
+
+                    <div class="mt-4">
+                        <a href="#contact" class="btn btn-primary px-4 py-2 rounded-pill shadow-sm">Contact Us</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <section id="about" class="py-5"></section>
+
+
+
+        <!-- footer-->
+
+        <!-- Remove the container if you want to extend the Footer to full width. -->
+        <div class="">
+            <!-- Footer -->
+            <footer class="text-center text-lg-start text-dark" style="background-color: rgb(38, 38, 38)">
+                <!-- Section: Social media -->
+
+
+                <!-- Section: Links  -->
+                <section class="">
+                    <div class="container text-center text-md-start mt-6">
+                        <!-- Grid row -->
+                        <div class="row mt-3">
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                                <!-- Content -->
+                                <h6 class="text-uppercase fw-bold text-light">Company:web-setu</h6>
+                                <hr class="text-light mb-4 mt-0 d-inline-block mx-auto"
+                                    style="width: 60px; background-color: #7c4dff; height: 2px" />
+                                <p style="color: #ccc;">
+                                    Web-सेतु didn’t just build us a website—they built us a digital identity. The
+                                    design is sleek, the user experience is seamless, and our customers love it
+                                </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                                <!-- Links -->
+                                <h6 class="text-light text-uppercase fw-bold">Products</h6>
+                                <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                    style="width: 60px; background-color: #7c4dff; height: 2px" />
+                                <p>
+                                    <a href="#!" class="text-blue">MDBootstrap</a>
+                                </p>
+                                <p>
+                                    <a href="#!" class="text-blue">MDWordPress</a>
+                                </p>
+                                <p>
+                                    <a href="#!" class="text-blue">BrandFlow</a>
+                                </p>
+                                <p>
+                                    <a href="#!" class="text-blue">Bootstrap Angular</a>
+                                </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                                <!-- Links -->
+                                <h6 class="text-light text-uppercase fw-bold">Useful links</h6>
+                                <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                    style="width: 60px; background-color: #7c4dff; height: 2px" />
+                                <p>
+                                    <a href="#home" class="text-blue">Home</a>
+                                </p>
+                                <p>
+                                    <a href="#project" class="text-blue">Projects</a>
+                                </p>
+                                <p>
+                                    <a href="#about_us" class="text-blue">about us</a>
+                                </p>
+                                <p>
+                                    <a href="#!" class="text-blue">Help</a>
+                                </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                                <!-- Links -->
+                                <h6 id="contact" class="text-uppercase fw-bold text-light">Contact</h6>""
+                                <a href="https://www.linkedin.com/in/vaibhav-ghoshi-60467830b/"><i  class=" bi bi-linkedin"></i></a>
+                                <a href="https://www.instagram.com/websetu.32?igsh=MTJwdXI3enBqdnpxNA=="><i id="insta" class="bi bi-instagram"></i></a>
+                                <a href="https://wa.me/916267277294"><i id="whatsapp" class="ml-2 bi bi-whatsapp"></i></a> 
+                                <hr class="mb-4 mt-0 d-inline-block mx-auto"
+                                    style="width: 60px; background-color: #7c4dff; height: 2px" />
+                                <p style="color: #fff;"><i class="fas fa-home mr-3"></i> Makronia , sagar (m.p.)</p>
+                                <p style="color: #fff;"><i class="fas fa-envelope mr-3"></i> vaibhav7290119@gmail.com
+                                </p>
+                                <p style="color: #fff;"><i class="fas fa-phone mr-3"></i> +91 6267277294</p>
+                                <p style="color: #fff;"><i class="fas fa-print mr-3"></i> +91 9131819391</p>
+                            </div>
+                            <!-- Grid column -->
+                        </div>
+                        <!-- Grid row -->
+                    </div>
+                </section>
+                <!-- Section: Links  -->
+
+                <!-- Copyright -->
+                <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2)">
+                    © 2020 Copyright:
+                    <a class="text-dark" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                </div>
+                <!-- Copyright -->
+            </footer>
+            <!-- Footer -->
+        </div>
+        <!-- End of .container -->
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+    integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="script.js"></script>
+<script src="sing.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

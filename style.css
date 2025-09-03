@@ -1,0 +1,356 @@
+@import url("https://fonts.googleapis.com/css2?family=Gajraj+One&family=Pacifico&family=Tillana:wght@400;500;600;700;800&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+  background-color: #e2f0f0;
+}
+
+body::before {
+  filter: blur(8x);
+}
+
+#setu {
+  padding-left: 10px;
+}
+
+/*for animaton*/
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 12ch;
+  }
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 2px 2px 10px rgba(0, 255, 255, 0.7);
+  }
+
+  100% {
+    text-shadow: 2px 2px 20px rgba(0, 255, 255, 1);
+  }
+}
+
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .welcome-text {
+    font-size: 2rem;
+  }
+
+  .company-name {
+    font-size: 2.5rem;
+  }
+}
+
+/* Button styling */
+.dropbtn {
+  background-color: transparent;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  color: rgb(3, 209, 250);
+  padding-top: 8px;
+}
+
+/* Mobile navbar dropdown background */
+.navbar .dropdown-menu.show {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid #ddd !important;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.12) !important;
+  padding: 10px 0 !important;
+}
+.navbar .dropdown-item {
+  color: #333 !important;
+  font-weight: 600 !important;
+  padding: 10px 18px !important;
+}
+.dropbtn:hover {
+  background-color: #66696c;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* smoooth scroll*/
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: transparent;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  z-index: 1;
+
+  font-family: serif;
+  font-weight: 800;
+  font-style: normal;
+  margin-top: 35px;
+  margin-left: 25px;
+  font-style: 22px;
+}
+
+/* Show dropdown on open with background color */
+.navbar .dropdown-menu.show {
+  background-color: #f8f9fa !important;
+  border: 1px solid #ddd;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: 0.2s;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* for cards */
+
+h1 {
+  color: #fff;
+}
+
+.lead {
+  color: #aaa;
+}
+
+.wrapper {
+  margin: 10vh;
+}
+
+.card {
+  border: none;
+  transition: all 500ms cubic-bezier(0.19, 1, 0.22, 1);
+  overflow: hidden;
+  border-radius: 20px;
+  min-height: 450px;
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0);
+
+  @media (max-width: 768px) {
+    min-height: 350px;
+  }
+
+  @media (max-width: 420px) {
+    min-height: 300px;
+  }
+
+  &.card-has-bg {
+    transition: all 500ms cubic-bezier(0.19, 1, 0.22, 1);
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    &:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background: inherit;
+      -webkit-filter: grayscale(1);
+      -moz-filter: grayscale(100%);
+      -ms-filter: grayscale(100%);
+      -o-filter: grayscale(100%);
+      filter: grayscale(100%);
+    }
+
+    &:hover {
+      transform: scale(0.98);
+      box-shadow: 0 0 5px -2px rgba(0, 0, 0, 0.3);
+      background-size: 130%;
+      transition: all 500ms cubic-bezier(0.19, 1, 0.22, 1);
+
+      .card-img-overlay {
+        transition: all 800ms cubic-bezier(0.19, 1, 0.22, 1);
+        background: rgb(255, 186, 33);
+        background: linear-gradient(
+          0deg,
+          rgba(255, 186, 33, 0.5) 0%,
+          rgba(255, 186, 33, 1) 100%
+        );
+      }
+    }
+  }
+
+  .card-footer {
+    background: none;
+    border-top: none;
+
+    .media {
+      img {
+        border: solid 3px rgba(255, 255, 255, 0.3);
+      }
+    }
+  }
+
+  .card-title {
+    font-weight: 800;
+  }
+
+  .card-meta {
+    color: rgba(0, 0, 0, 0.3);
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 2px;
+  }
+
+  .card-body {
+    transition: all 500ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+
+  &:hover {
+    .card-body {
+      margin-top: 30px;
+      transition: all 800ms cubic-bezier(0.19, 1, 0.22, 1);
+    }
+
+    cursor: pointer;
+    transition: all 800ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+
+  .card-img-overlay {
+    transition: all 800ms cubic-bezier(0.19, 1, 0.22, 1);
+    background: rgb(255, 186, 33);
+    background: linear-gradient(
+      0deg,
+      rgba(255, 186, 33, 0.3785889355742297) 0%,
+      rgba(255, 186, 33, 1) 100%
+    );
+  }
+}
+
+/* end*/
+
+/* project main div work */
+.project-box {
+  height: 80vh;
+  width: 100%;
+  background-color: pink;
+  display: flex;
+}
+
+/*end*/
+
+/* Responsive styles for mobile devices */
+@media (max-width: 576px) {
+  .image-box {
+    height: 60vh !important;
+  }
+  .welcome-text-div {
+    width: 98% !important;
+    padding: 0 5px;
+  }
+  .welcome-text {
+    font-size: 1.3rem !important;
+    white-space: normal !important;
+    border-right: none !important;
+    animation: none !important;
+  }
+  .company-name {
+    font-size: 1.7rem !important;
+    margin-top: 5px !important;
+    animation: none !important;
+    transform: none !important;
+  }
+  .text-div {
+    font-size: 1rem !important;
+    padding: 8px !important;
+  }
+  .navbar-brand {
+    font-size: 1.5rem !important;
+  }
+  .navbar {
+    padding: 0.3rem 0.5rem !important;
+  }
+  .container,
+  .container-fluid {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+  .card {
+    min-height: 220px !important;
+    border-radius: 12px !important;
+  }
+  .card-title {
+    font-size: 1.1rem !important;
+  }
+  .card-body {
+    font-size: 0.95rem !important;
+  }
+  .project-box {
+    height: auto !important;
+    flex-direction: column !important;
+    background-color: #ffe4e1 !important;
+  }
+  #about_us .row {
+    flex-direction: column !important;
+  }
+  .col-lg-5,
+  .col-lg-7,
+  .col-lg-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+  .footer {
+    font-size: 0.9rem !important;
+    padding: 10px 0 !important;
+  }
+  .bi {
+    font-size: 20px !important;
+    margin-right: 6px !important;
+  }
+}
+
+/*social media icon style*/
+.bi {
+  font-size: 24px;
+  margin-right: 10px;
+  color: #777;
+}
+.bi:hover {
+  color: #007bff;
+}
+.bi-whatsapp:hover {
+  color: #25d366;
+}
+#insta:hover {
+  color: #c13584;
+}
+#whatsapp {
+  margin-right: -113pxpx;
+}
+/* end*/
